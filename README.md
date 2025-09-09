@@ -1,12 +1,8 @@
 # Example Markdown file with Themed Mermaid Diagram
 
-## ✅ Using Custom Theme
+## ✅ Example 1: Using Custom Theme
 
 ```mermaid
----
-title: OpenShift Advanced Cluster Management (ACM)
----
-
 %%{
   init: {
     'theme': 'base',
@@ -38,11 +34,9 @@ graph TD
         Hub -- Managed by ACM --> Stage
 ```
 
-```mermaid
----
-title: Deploying with ACM
----
+## ✅ Example 2: Using Custom Theme
 
+```mermaid
 %%{
   init: {
     'theme': 'base',
@@ -93,13 +87,9 @@ graph TD
 	GitOpsStage -- "Continously deploys<br />application repos" --> StageApplications
 ```
 
-## ❌ Without Custom Theme
+## ❌ Example 1: Without Custom Theme
 
 ```mermaid
----
-title: OpenShift Advanced Cluster Management (ACM)
----
-
 graph TD
         Dev["<b>Dev OpenShift Cluster</b><br />(OpenShift GitOps,<br />Development Applications)"]
         Hub["<b>Hub OpenShift Cluster</b><br />(Red Hat Advanced Cluster Management (ACM) for Kubernetes,<br />OpenShift GitOps, Shared Applications)"]
@@ -115,11 +105,9 @@ graph TD
         Hub -- Managed by ACM --> Stage
 ```
 
-```mermaid
----
-title: Deploying with ACM
----
+## ❌ Example 2: Without Custom Theme
 
+```mermaid
 graph TD
 	Admin["Admin 🧑‍💻"]
 	ACM["Red Hat Advanced Cluster<br />Mangement (ACM) for Kubernetes"]
